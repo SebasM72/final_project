@@ -1,0 +1,209 @@
+/*
+    Name: Sebastian Milian
+    Date: April 19 2026
+    Description: Main CSS file for my final project portfolio website.
+*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1f3c5b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    margin-top: 0;
+}
+
+nav {
+    background-color: #2f5f8f;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #1f3c5b;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #dddddd;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #1f3c5b;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.main-image {
+    width: 100%;
+    max-width: 750px;
+    display: block;
+    margin: 15px auto;
+    border: 3px solid #d6dce2;
+}
+
+.section-image {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border: 3px solid #d6dce2;
+}
+
+.profile-image {
+    width: 250px;
+    display: block;
+    margin: 15px auto;
+    border: 3px solid #d6dce2;
+}
+
+.two-column {
+    display: flex;
+    gap: 30px;
+}
+
+.two-column div {
+    flex: 1;
+    background-color: #eef3f7;
+    padding: 20px;
+    border: 1px solid #d6dce2;
+}
+
+ul,
+ol {
+    line-height: 1.8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #1f3c5b;
+    color: white;
+    padding: 10px;
+    border: 1px solid #cccccc;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #cccccc;
+}
+
+tr:nth-child(even) {
+    background-color: #eef3f7;
+}
+
+form {
+    background-color: #eef3f7;
+    padding: 20px;
+    border: 1px solid #d6dce2;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: #1f3c5b;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #2f5f8f;
+}
+
+audio {
+    width: 100%;
+    max-width: 500px;
+}
+
+footer {
+    background-color: #1f3c5b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Responsive design for smaller screens */
+@media only screen and (max-width: 700px) {
+    nav li {
+        display: block;
+    }
+
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .two-column {
+        display: block;
+    }
+
+    .two-column div {
+        margin-bottom: 20px;
+    }
+
+    .profile-image {
+        width: 200px;
+    }
+}
